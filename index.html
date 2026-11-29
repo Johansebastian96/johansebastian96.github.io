@@ -96,6 +96,21 @@ nav{position:fixed;z-index:60;top:14px;left:50%;transform:translateX(-50%);width
 .f3k .n{font-weight:200;font-size:clamp(40px,4.6vw,68px);letter-spacing:-.06em;line-height:.9;color:#c4e326}
 .f3k p{margin:10px 0 0;color:#b9bbbe;font-size:14px;line-height:1.45}
 @media(max-width:820px){.f3g{grid-template-columns:1fr}.f3k{grid-template-columns:repeat(2,minmax(0,1fr))}.f3 .win{transform:none}}
+/* certs */
+.cg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.ce{border:1px solid var(--dl);border-radius:16px;padding:18px 18px 16px;display:flex;flex-direction:column;gap:12px;min-height:168px;background:#1f2020;transition:transform .35s,border-color .35s,background .35s}
+.ce:hover{transform:translateY(-5px);border-color:#8a8c8f}
+.ce.ft{grid-column:span 2;background:linear-gradient(150deg,rgba(196,227,38,.14),#1f2020 55%);border-color:rgba(196,227,38,.45)}
+.ce .ct{display:flex;justify-content:space-between;align-items:center}
+.ce .lg{width:42px;height:42px;border-radius:12px;background:#2a2b2b;display:grid;place-items:center}
+.ce .lg img{filter:invert(1);opacity:.92}
+.ce .lg em{font-style:normal;font-family:'Geist Mono',monospace;font-size:15px;color:#ebecee}
+.ce.ft .lg{background:#c4e326}.ce.ft .lg img{filter:none}.ce.ft .lg em{color:#1c1d1d}
+.ce .yr{font-family:'Geist Mono',monospace;font-size:11px;letter-spacing:.1em;color:var(--dmute)}
+.ce b{font-weight:300;font-size:clamp(16px,1.35vw,19px);letter-spacing:-.02em;line-height:1.2;color:#ebecee}
+.ce.ft b{font-size:clamp(20px,1.9vw,28px)}
+.ce .is{margin-top:auto;font-family:'Geist Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--dmute)}
+@media(max-width:900px){.cg{grid-template-columns:repeat(2,minmax(0,1fr))}.ce.ft{grid-column:span 2}}
 /* marquee */
 .mq{overflow:hidden;border-block:1px solid var(--dl);padding:26px 0;background:var(--bk)}
 .mq .tr{display:flex;gap:64px;width:max-content;animation:mq 55s linear infinite}
@@ -231,6 +246,7 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;paddin
 <a href="#funnel3d">Funnel 3D</a>
 <a href="#ruta"><span class="es">Trayectoria</span><span class="en">Career</span></a>
 <a href="#stack">Stack</a>
+<a href="#certs"><span class="es">Certificaciones</span><span class="en">Certifications</span></a>
 </div>
 <div class="lang" role="group" aria-label="Idioma"><button id="les" aria-pressed="true">ES</button><button id="len" aria-pressed="false">EN</button></div>
 <a class="btn m" href="#contacto" style="min-height:40px;padding:0 18px"><span class="es">Hablemos</span><span class="en">Let's talk</span></a>
@@ -374,12 +390,14 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;paddin
 <p class="lead"><span class="es">Pauta, medición, automatización e IA en el día a día.</span><span class="en">Media, measurement, automation and AI, every day.</span></p></div>
 <div class="logos" id="logos"></div>
 <div class="txt" id="txt"></div>
-<div class="certs">
-<div><b>Anthropic Academy</b><span><span class="es">18+ cursos · Claude Code, MCP, agentes · 2026</span><span class="en">18+ courses · Claude Code, MCP, agents · 2026</span></span></div>
-<div><b>Google Skillshop</b><span><span class="es">Search, Shopping, Video, Medición, AI Ads · 2026</span><span class="en">Search, Shopping, Video, Measurement, AI Ads · 2026</span></span></div>
-<div><b>Media Buying Professional</b><span>Meta · Google · TikTok · 2023</span></div>
-<div><b>OBS · Icesi</b><span><span class="es">Maestría en curso · Mercadeo Internacional 2019</span><span class="en">Master's in progress · Int'l Marketing 2019</span></span></div>
 </div>
+</section>
+<section class="sp" id="certs">
+<div class="wrap">
+<div class="rule"><span>Charry.</span><span class="es">Certificaciones</span><span class="en">Certifications</span><span>06b</span></div>
+<div class="two"><h2><span class="es">13 certificaciones,</span><span class="en">13 certifications,</span><span class="it"><span class="es">de Amazon a Anthropic.</span><span class="en">from Amazon to Anthropic.</span></span></h2>
+<p class="lead"><span class="es">Pauta, analítica, automatización e IA. Más la maestría en curso en OBS y Mercadeo Internacional en Icesi.</span><span class="en">Media, analytics, automation and AI. Plus a master's in progress at OBS and International Marketing at Icesi.</span></p></div>
+<div class="cg"><div class="ce ft"><div class="ct"><span class="lg"><em>a</em></span><span class="yr">2025</span></div><b><span class="es">Certificación avanzada de retail · Amazon Ads</span><span class="en">Advanced Retail Certification · Amazon Ads</span></b><span class="is">Amazon</span></div><div class="ce ft"><div class="ct"><span class="lg"><img src="https://cdn.jsdelivr.net/npm/simple-icons@16.38.1/icons/anthropic.svg" alt="" width="22" height="22"></span><span class="yr">2026</span></div><b><span class="es">Claude Code, MCP y agentes · 18+ cursos</span><span class="en">Claude Code, MCP & agents · 18+ courses</span></b><span class="is">Anthropic Academy</span></div><div class="ce ft"><div class="ct"><span class="lg"><img src="https://cdn.jsdelivr.net/npm/simple-icons@16.38.1/icons/google.svg" alt="" width="22" height="22"></span><span class="yr">2026</span></div><b><span class="es">Search, Shopping, Video, Medición y AI Ads</span><span class="en">Search, Shopping, Video, Measurement & AI Ads</span></b><span class="is">Google Skillshop</span></div><div class="ce"><div class="ct"><span class="lg"><img src="https://cdn.jsdelivr.net/npm/simple-icons@16.38.1/icons/looker.svg" alt="" width="22" height="22"></span><span class="yr">2022</span></div><b><span class="es">Qualify Google Data Studio (Looker Studio)</span><span class="en">Qualify Google Data Studio (Looker Studio)</span></b><span class="is">DataSavvy</span></div><div class="ce"><div class="ct"><span class="lg"><img src="https://cdn.jsdelivr.net/npm/simple-icons@16.38.1/icons/googleanalytics.svg" alt="" width="22" height="22"></span><span class="yr">2022</span></div><b><span class="es">Business Analytics · Data Studio</span><span class="en">Business Analytics · Data Studio</span></b><span class="is">Google Skillshop</span></div><div class="ce"><div class="ct"><span class="lg"><em>J</em></span><span class="yr">2022</span></div><b><span class="es">Marketing Digital para Servicios Financieros</span><span class="en">Digital Marketing for Financial Services</span></b><span class="is">Pontificia Universidad Javeriana</span></div><div class="ce"><div class="ct"><span class="lg"><em>M</em></span><span class="yr">2022</span></div><b><span class="es">Instagram Automation</span><span class="en">Instagram Automation</span></b><span class="is">ManyChat</span></div><div class="ce"><div class="ct"><span class="lg"><img src="https://cdn.jsdelivr.net/npm/simple-icons@16.38.1/icons/meta.svg" alt="" width="22" height="22"></span><span class="yr">2023</span></div><b><span class="es">Media Buying Professional</span><span class="en">Media Buying Professional</span></b><span class="is">Meta · Google · TikTok</span></div><div class="ce"><div class="ct"><span class="lg"><img src="https://cdn.jsdelivr.net/npm/simple-icons@16.38.1/icons/coursera.svg" alt="" width="22" height="22"></span><span class="yr">2021</span></div><b><span class="es">Advanced Targeted Ads con Facebook Audience Insights</span><span class="en">Advanced Targeted Ads with Facebook Audience Insights</span></b><span class="is">Coursera</span></div><div class="ce"><div class="ct"><span class="lg"><em>in</em></span><span class="yr">2021</span></div><b><span class="es">Certified Strategy Ads</span><span class="en">Certified Strategy Ads</span></b><span class="is">LinkedIn</span></div><div class="ce"><div class="ct"><span class="lg"><img src="https://cdn.jsdelivr.net/npm/simple-icons@16.38.1/icons/instagram.svg" alt="" width="22" height="22"></span><span class="yr">2021</span></div><b><span class="es">Advanced Certified Strategy Ads</span><span class="en">Advanced Certified Strategy Ads</span></b><span class="is">Instagram for Business</span></div><div class="ce"><div class="ct"><span class="lg"><em>G</em></span><span class="yr">2021</span></div><b><span class="es">Growth Hacking y Marketing Automation</span><span class="en">Growth Hacking & Marketing Automation</span></b><span class="is">Growit School</span></div><div class="ce"><div class="ct"><span class="lg"><img src="https://cdn.jsdelivr.net/npm/simple-icons@16.38.1/icons/google.svg" alt="" width="22" height="22"></span><span class="yr">2021</span></div><b><span class="es">Project Management</span><span class="en">Project Management</span></b><span class="is">Google Skillshop</span></div></div>
 </div>
 </section>
 <section class="sp steel">
