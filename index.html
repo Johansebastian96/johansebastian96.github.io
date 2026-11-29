@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="description" content="Johan Charry · Paid Media & Growth Specialist. Hasta USD 1M al mes en pauta, 21 países, ROAS 21,9x.">
+<meta property="og:title" content="Johan Charry · Pauta que vende">
+<meta property="og:description" content="Paid Media & Growth · LATAM, EE. UU., Europa y Asia">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Johan Charry · Portafolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@200;300;400;500&family=Geist+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@1,6..72,300;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{--bk:#1c1d1d;--bk2:#2a2b2b;--steel:#ebecee;--steel2:#d9dadd;--ink:#1c1d1d;--mint:#c4e326;--mute:#6e7073;--dmute:#8a8c8f;--dl:#3d3d3d;--sl:#c9cbce;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bk);color:#f1f2f3;font:16px/1.5 'Geist',system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+html[lang=es] .en,html[lang=en] .es{display:none!important}
+a{color:inherit;text-decoration:none}
+img,svg,canvas{max-width:100%;display:block}
+.wrap{max-width:1280px;margin:0 auto}
+.sp{padding:clamp(64px,9vw,128px) max(5vw,16px);position:relative}
+.steel{background:var(--steel);color:var(--ink)}
+.rule{display:flex;justify-content:space-between;align-items:center;gap:16px;border-bottom:1px solid var(--dl);padding-bottom:14px;margin-bottom:clamp(36px,5vw,64px);font:500 12px 'Geist Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--dmute)}
+.steel .rule{border-color:var(--sl);color:var(--mute)}
+.rule b{font-weight:500;color:var(--mint)}
+.steel .rule b{color:#5c6b0a}
+h1,h2{font-weight:200;letter-spacing:-.045em;line-height:1;margin:0}
+h1{font-size:clamp(56px,9vw,148px)}
+h2{font-size:clamp(44px,6vw,92px)}
+.it{display:block;font-family:'Newsreader',Georgia,serif;font-style:italic;font-weight:300;letter-spacing:-.025em}
+.mono{font:500 12px 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase}
+.lead{font-size:clamp(17px,1.5vw,21px);font-weight:300;line-height:1.45;max-width:44ch;color:#cdcfd2}
+.steel .lead{color:#3d3d3d}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:40px;align-items:end;margin-bottom:clamp(40px,5vw,72px)}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+/* loader */
+#ld{position:fixed;inset:0;z-index:200;background:var(--bk);display:grid;grid-template-rows:1fr auto;padding:max(5vw,16px);transition:transform 1s cubic-bezier(.76,0,.24,1)}
+#ld.out{transform:translateY(-100%)}
+#ld .n{align-self:end;font-weight:200;font-size:clamp(90px,20vw,280px);letter-spacing:-.07em;line-height:.8}
+#ld .bar{height:1px;background:var(--dl);margin-top:24px;position:relative}
+#ld .bar i{position:absolute;inset:0 auto 0 0;width:0;background:var(--mint)}
+#ld .t{display:flex;justify-content:space-between;margin-top:14px;color:var(--dmute)}
+/* nav */
+nav{position:fixed;z-index:60;top:14px;left:50%;transform:translateX(-50%);width:min(1120px,calc(100% - 24px));display:flex;align-items:center;gap:6px;padding:7px 7px 7px 18px;border-radius:999px;background:rgba(28,29,29,.72);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.09)}
+.logo{display:flex;align-items:center;gap:10px;margin-right:auto;font-weight:400;font-size:18px;letter-spacing:-.02em;white-space:nowrap}
+.logo img{width:30px;height:30px;border-radius:50%;object-fit:cover;background:#3d3d3d}
+.logo b{color:var(--mint);font-weight:400}
+.links{display:flex}
+.links a{font-size:14px;padding:9px 12px;border-radius:999px;color:#c6c8cb}
+.links a:hover{background:rgba(255,255,255,.07);color:#fff}
+.lang{display:flex;border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:3px}
+.lang button{all:unset;cursor:pointer;font:500 12px 'Geist Mono',monospace;padding:7px 10px;border-radius:999px;color:#a3a5a8}
+.lang button[aria-pressed=true]{background:#f1f2f3;color:var(--bk)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:0 24px;border-radius:999px;font-weight:500;font-size:15px;white-space:nowrap;border:1px solid transparent;cursor:pointer}
+.btn.m{background:var(--mint);color:#1c1d1d}
+.btn.g{border-color:rgba(255,255,255,.22);color:#f1f2f3}
+.btn:focus-visible,.lang button:focus-visible{outline:2px solid var(--mint);outline-offset:2px}
+@media(max-width:900px){.links{display:none}}
+/* hero */
+.hero{min-height:min(100svh,980px);display:grid;align-items:end;padding-top:120px;overflow:hidden}
+#gl{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;width:100%}
+.hero .glow{position:absolute;inset:auto 0 0 0;height:60%;background:linear-gradient(0deg,var(--bk) 10%,transparent);pointer-events:none}
+.hero h1 .it{color:#f1f2f3}
+.hero-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:28px;margin-top:36px;padding-top:24px;border-top:1px solid var(--dl)}
+.chipline{display:flex;flex-wrap:wrap;gap:8px}
+.chipline span{font:500 12px 'Geist Mono',monospace;letter-spacing:.08em;text-transform:uppercase;padding:8px 12px;border:1px solid var(--dl);border-radius:999px;color:#bcbec1}
+.live{display:inline-flex;align-items:center;gap:10px;color:#cdcfd2;font-size:14px;margin-bottom:22px}
+.live i{width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 0 rgba(196,227,38,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 12px rgba(196,227,38,0)}100%{box-shadow:0 0 0 0 rgba(196,227,38,0)}}
+/* marquee */
+.mq{overflow:hidden;border-block:1px solid var(--dl);padding:26px 0;background:var(--bk)}
+.mq .tr{display:flex;gap:64px;width:max-content;animation:mq 55s linear infinite}
+.mq span{font-size:clamp(22px,2.4vw,32px);font-weight:300;letter-spacing:-.03em;color:#8a8c8f;white-space:nowrap}
+.mq span:nth-child(3n+2){font-family:'Newsreader',serif;font-style:italic;color:#d4d6d9}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* numbers */
+.big3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.big3>div{border-top:1px solid var(--ink);padding-top:18px}
+.big3 .num,.num{font-weight:200;font-size:clamp(56px,7.2vw,112px);letter-spacing:-.07em;line-height:.9;margin:0 0 14px;white-space:nowrap}
+.num small{font-size:.38em;letter-spacing:-.03em;color:var(--mute);margin-left:4px}
+.big3 p{margin:0;font-size:15px;color:#2f3031;max-width:30ch}
+.big3 .mono{color:var(--mute);display:block;margin-top:8px}
+.small4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:clamp(40px,5vw,72px)}
+.small4 div{border-top:1px solid var(--sl);padding-top:14px}
+.small4 b{display:block;font-weight:200;font-size:clamp(40px,4.6vw,64px);letter-spacing:-.05em;line-height:1}
+.small4 span{font-size:14px;color:var(--mute)}
+.cap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid var(--sl);margin-top:clamp(40px,5vw,64px);padding-top:18px;font-size:15px}
+.cap i{font-family:'Newsreader',serif}
+@media(max-width:860px){.big3{grid-template-columns:minmax(0,1fr)}.small4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* map */
+.mapbox{position:relative;border:1px solid var(--dl);border-radius:28px;background:radial-gradient(120% 80% at 30% 50%,#2b2c2c,#1c1d1d 70%);padding:clamp(12px,2vw,28px);overflow:hidden}
+#map{width:100%;height:auto;aspect-ratio:2/1}
+.maplist{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:28px}
+.maplist div{border-top:1px solid var(--dl);padding-top:12px}
+.maplist b{display:block;font-weight:300;font-size:30px;letter-spacing:-.04em;color:var(--mint)}
+.maplist p{margin:4px 0 0;font-size:14px;color:#b4b6b9}
+@media(max-width:860px){.maplist{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* funnel */
+.fun{display:grid;gap:8px}
+.fr{display:grid;grid-template-columns:150px minmax(0,1fr) 220px;gap:18px;align-items:center}
+.fr .lb{font:500 13px 'Geist Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.fr .bx{height:58px;border-radius:12px;background:var(--steel2);display:flex;align-items:center;padding:0 18px;font-size:15px;color:#2f3031;transform-origin:left;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.fr.hot .bx{background:var(--ink);color:#f1f2f3}
+.fr.win .bx{background:var(--mint);color:#1c1d1d;font-weight:500}
+.fr .nt{font-size:14px;color:#2f3031}
+.fr.win .nt,.fr.hot .nt{font-weight:500;color:var(--ink)}
+.pre .bx{transform:scaleX(.05)}
+.proof3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:clamp(40px,5vw,64px)}
+.proof3 div{background:#fff;border-radius:22px;padding:24px}
+.proof3 b{display:block;font-weight:200;font-size:clamp(40px,4vw,58px);letter-spacing:-.05em;line-height:1;margin-bottom:10px}
+.proof3 p{margin:0;font-size:15px;color:#2f3031}
+.proof3 .mono{color:var(--mute);margin-top:12px;display:block}
+@media(max-width:860px){.fr{grid-template-columns:90px minmax(0,1fr)}.fr .nt{grid-column:2}.proof3{grid-template-columns:minmax(0,1fr)}}
+/* cases */
+.car{display:grid;grid-auto-flow:column;grid-auto-columns:min(460px,86%);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:16px;scrollbar-width:thin;scrollbar-color:#555 transparent}
+.card{scroll-snap-align:start;background:var(--bk2);border:1px solid var(--dl);border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:18px;min-height:560px}
+.card .top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.card .k{font-weight:200;font-size:clamp(56px,6vw,84px);letter-spacing:-.06em;line-height:.9;color:var(--mint);white-space:nowrap}
+.card h3{font-weight:300;font-size:28px;letter-spacing:-.03em;margin:0}
+.card h3 .it{display:inline}
+.card .vz{flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:10px}
+.card p{margin:0;font-size:15px;color:#bcbec1}
+.card p b{color:#f1f2f3;font-weight:500}
+.hb{display:grid;grid-template-columns:96px minmax(0,1fr) 56px;gap:10px;align-items:center;font-size:13px;color:#b4b6b9}
+.hb .t{height:10px;border-radius:5px;background:#383939;overflow:hidden}
+.hb .t i{display:block;height:100%;background:var(--mint);border-radius:5px}
+.hb .t i.r{background:#ff6b57}.hb .t i.g{background:#6e7073}
+.hb b{font:500 12px 'Geist Mono',monospace;text-align:right;color:#f1f2f3}
+.pp{display:flex;gap:4px}
+.pp span{flex:1;font:500 11px 'Geist Mono',monospace;text-align:center;padding:12px 2px;border:1px solid var(--dl);border-radius:10px;color:#a3a5a8}
+.pp span.on{background:var(--mint);color:#1c1d1d;border-color:var(--mint)}
+.st{display:flex;height:40px;border-radius:10px;overflow:hidden}
+.st i{display:grid;place-items:center;font:500 13px 'Geist Mono',monospace;color:#1c1d1d}
+.dots9{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.dots9 span{display:flex;align-items:center;gap:8px;font-size:12px;color:#b4b6b9;border:1px solid var(--dl);border-radius:10px;padding:9px}
+.dots9 span::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c,var(--mint));flex:none}
+.carnav{display:flex;gap:8px;justify-content:flex-end;margin-top:16px}
+.carnav button{all:unset;cursor:pointer;width:46px;height:46px;border-radius:50%;border:1px solid var(--dl);display:grid;place-items:center;color:#f1f2f3}
+.carnav button:focus-visible{outline:2px solid var(--mint)}
+/* gantt */
+.gantt{position:relative}
+.yrs{display:grid;grid-template-columns:200px repeat(8,minmax(0,1fr));font:500 12px 'Geist Mono',monospace;color:var(--mute);border-bottom:1px solid var(--sl);padding-bottom:10px}
+.gr{display:grid;grid-template-columns:200px minmax(0,1fr);align-items:center;border-bottom:1px solid var(--sl);min-height:58px}
+.gr .nm{font-size:16px;line-height:1.2;padding-right:12px}
+.gr .nm small{display:block;color:var(--mute);font-size:12px;margin-top:2px}
+.gr .lane{position:relative;height:58px;background:repeating-linear-gradient(90deg,transparent 0,transparent calc(12.5% - 1px),var(--sl) calc(12.5% - 1px),var(--sl) 12.5%)}
+.gr .lane i{position:absolute;top:19px;height:20px;border-radius:10px;background:var(--ink)}
+.gr .lane i.now{background:var(--mint)}
+.gr .lane i.now::after{content:"";position:absolute;right:-4px;top:4px;width:12px;height:12px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 6px rgba(196,227,38,.25)}
+.gnote{font-size:13px;color:var(--mute);margin-top:12px}
+@media(max-width:760px){.yrs,.gr{grid-template-columns:110px minmax(0,1fr)}.yrs span:nth-child(even){visibility:hidden}.gr .nm{font-size:13px}}
+.cl{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.cl span{font-size:13px;padding:8px 13px;border-radius:999px;background:#fff;color:#2f3031}
+/* logos */
+.logos{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+.lg{border:1px solid var(--dl);border-radius:18px;padding:20px 14px;display:flex;flex-direction:column;align-items:center;gap:12px;background:var(--bk2);transition:border-color .3s,transform .3s}
+.lg:hover{border-color:var(--mint);transform:translateY(-3px)}
+.lg img{width:30px;height:30px;filter:invert(1) brightness(.95)}
+.lg span{font-size:13px;color:#b4b6b9;text-align:center}
+.txt{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.txt span{font-size:13px;padding:9px 14px;border:1px solid var(--dl);border-radius:999px;color:#c6c8cb}
+.certs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:clamp(40px,5vw,64px)}
+.certs div{border-top:1px solid var(--dl);padding-top:14px}
+.certs b{display:block;font-weight:400;font-size:17px}
+.certs span{font-size:14px;color:var(--dmute)}
+@media(max-width:980px){.logos{grid-template-columns:repeat(4,minmax(0,1fr))}.certs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.logos{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
+.ph{position:relative;aspect-ratio:1;border-radius:36px;overflow:hidden;background:radial-gradient(70% 70% at 50% 60%,#e3f28a 0%,#a9c41f 30%,#1c1d1d 75%)}
+.ph::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(28,29,29,.0) 0 3px,rgba(28,29,29,.18) 3px 4px);z-index:2;pointer-events:none;mix-blend-mode:multiply}
+.ph img{position:absolute;inset:6% 0 0 0;width:100%;height:94%;object-fit:contain;object-position:bottom;z-index:1;filter:contrast(1.05)}
+.ph .tag{position:absolute;z-index:3;left:18px;bottom:18px;background:rgba(5,6,6,.78);color:#f1f2f3;border-radius:999px;padding:9px 14px;font:500 12px 'Geist Mono',monospace;letter-spacing:.08em;text-transform:uppercase;backdrop-filter:blur(8px)}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:32px}
+.facts div{border-top:1px solid var(--sl);padding-top:12px}
+.facts b{display:block;font-weight:400;font-size:17px}
+.facts span{font-size:14px;color:var(--mute)}
+@media(max-width:860px){.about{grid-template-columns:minmax(0,1fr)}.ph{max-width:460px}}
+/* contact */
+.cta h2{font-size:clamp(52px,8vw,128px)}
+.cl2{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:clamp(40px,5vw,72px)}
+.cl2 div{border-top:1px solid var(--dl);padding-top:14px;display:flex;flex-direction:column;gap:6px}
+.cl2 .v{font-size:17px;overflow-wrap:anywhere}
+.cp{all:unset;cursor:pointer;align-self:flex-start;font:500 11px 'Geist Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--mint);padding:6px 0}
+.cp:focus-visible{outline:2px solid var(--mint)}
+footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:24px max(5vw,16px);border-top:1px solid var(--dl);color:var(--dmute);font-size:13px}
+@media(max-width:860px){.cl2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+.r{animation:rise 1s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(1.3s + var(--d,0)*120ms)}
+@media(prefers-reduced-motion:reduce){.r,.mq .tr,.live i{animation:none}#ld{display:none}.pre .bx{transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="ld" aria-hidden="true"><div class="n" id="ldn">0</div><div><div class="bar"><i id="ldb"></i></div><div class="t mono"><span>Charry. · Portfolio 2026</span><span>Paid Media &amp; Growth</span></div></div></div>
+<nav aria-label="Menú">
+<a class="logo" href="#top"><img src="a.webp" alt="">Charry<b>.</b></a>
+<div class="links">
+<a href="#numeros"><span class="es">Números</span><span class="en">Numbers</span></a>
+<a href="#mapa"><span class="es">Mapa</span><span class="en">Map</span></a>
+<a href="#embudo"><span class="es">Embudo</span><span class="en">Funnel</span></a>
+<a href="#casos"><span class="es">Casos</span><span class="en">Cases</span></a>
+<a href="#ruta"><span class="es">Trayectoria</span><span class="en">Career</span></a>
+<a href="#stack">Stack</a>
+</div>
+<div class="lang" role="group" aria-label="Idioma"><button id="les" aria-pressed="true">ES</button><button id="len" aria-pressed="false">EN</button></div>
+<a class="btn m" href="#contacto" style="min-height:40px;padding:0 18px"><span class="es">Hablemos</span><span class="en">Let's talk</span></a>
+</nav>
+<header class="sp hero" id="top">
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="glow"></div>
+<div class="wrap">
+<div class="live r" style="--d:0"><i></i><span class="es">Disponible · agencias, empresas y marcas</span><span class="en">Available · agencies, companies and brands</span></div>
+<h1 class="r" style="--d:1">Johan Charry.<span class="it"><span class="es">Pauta que vende.</span><span class="en">Media that sells.</span></span></h1>
+<div class="hero-foot r" style="--d:3">
+<div class="chipline"><span>Paid Media &amp; Growth</span><span>USD 1M / <span class="es">mes</span><span class="en">month</span></span><span>21 <span class="es">países</span><span class="en">countries</span></span><span>B2B · B2C · SQL</span></div>
+<div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn m" href="#casos"><span class="es">Ver resultados</span><span class="en">See results</span> →</a><a class="btn g" href="https://wa.me/573155237363">WhatsApp</a></div>
+</div>
+</div>
+</header>
+<div class="mq" aria-label="Marcas"><div class="tr" id="mq"></div></div>
+<section class="sp steel" id="numeros">
+<div class="wrap">
+<div class="rule"><span>Charry.</span><span class="es">Resultados</span><span class="en">Results</span><span>01</span></div>
+<div class="two"><h2><span class="es">Los números</span><span class="en">The numbers</span><span class="it"><span class="es">que me respaldan.</span><span class="en">that back me up.</span></span></h2>
+<p class="lead"><span class="es">De cuentas que operé. Te muestro el administrador en una llamada.</span><span class="en">From accounts I ran. I'll show you the ads manager on a call.</span></p></div>
+<div class="big3">
+<div><p class="num"><span class="es">USD 1M</span><span class="en">USD 1M</span></p><p><span class="es">presupuesto de pauta gestionado en un solo mes.</span><span class="en">ad budget managed in a single month.</span></p><span class="mono"><span class="es">máximo mensual</span><span class="en">monthly peak</span></span></div>
+<div><p class="num" data-to="21.9" data-x="x">21,9x</p><p><span class="es">ROAS de Performance Max en el Hot Sale Argentina.</span><span class="en">Performance Max ROAS at Hot Sale Argentina.</span></p><span class="mono">Vitalis Navitas · 2025</span></div>
+<div><p class="num" data-to="9.5" data-x="x">9,5x</p><p><span class="es">ROAS escalado desde 1,25x en e-commerce.</span><span class="en">ROAS scaled from 1.25x in e-commerce.</span></p><span class="mono"><span class="es">7,6 veces más retorno</span><span class="en">7.6× the return</span></span></div>
+</div>
+<div class="small4">
+<div><b data-to="17.4" data-x="x">17,4x</b><span>ROAS Google Search · Hot Sale</span></div>
+<div><b data-to="5.23" data-x="x">5,23x</b><span><span class="es">ROI en el sector salud</span><span class="en">ROI in healthcare</span></span></div>
+<div><b>USD 85K</b><span><span class="es">en ventas con USD 500/día</span><span class="en">in sales on USD 500/day</span></span></div>
+<div><b data-to="100">100</b><span><span class="es">cuentas publicitarias operadas</span><span class="en">ad accounts operated</span></span></div>
+</div>
+<div class="cap"><span><span class="es">Presupuesto planificado para un solo Hot Sale:</span><span class="en">Budget planned for a single Hot Sale:</span> <b>ARS 182M</b> <i><span class="es">en 5 canales, con meta de ARS 807M en ventas.</span><span class="en">across 5 channels, targeting ARS 807M in sales.</span></i></span><span class="mono" style="color:var(--mute)">Vitalis Navitas · 2026</span></div>
+</div>
+</section>
+<section class="sp" id="mapa">
+<div class="wrap">
+<div class="rule"><span>Charry.</span><span class="es">Alcance</span><span class="en">Reach</span><span>02</span></div>
+<div class="two"><h2><span class="es">21 países,</span><span class="en">21 countries,</span><span class="it"><span class="es">cuatro continentes.</span><span class="en">four continents.</span></span></h2>
+<p class="lead"><span class="es">Desde Cali, remoto. Campañas para LATAM, Norteamérica, Europa y Asia.</span><span class="en">From Cali, remote. Campaigns for LATAM, North America, Europe and Asia.</span></p></div>
+<div class="mapbox"><svg id="map" viewBox="0 0 1000 500" role="img" aria-label="Mapa de los 21 países donde ha pautado"></svg></div>
+<div class="maplist">
+<div><b>15</b><p>LATAM · Colombia, México, Chile, Argentina, Perú, Panamá, Centroamérica, Caribe</p></div>
+<div><b>1</b><p><span class="es">Norteamérica · EE. UU.</span><span class="en">North America · USA</span></p></div>
+<div><b>3</b><p><span class="es">Europa · España, Reino Unido, Rusia</span><span class="en">Europe · Spain, UK, Russia</span></p></div>
+<div><b>2</b><p><span class="es">Asia · India, Sri Lanka</span><span class="en">Asia · India, Sri Lanka</span></p></div>
+</div>
+</div>
+</section>
+<section class="sp steel" id="embudo">
+<div class="wrap">
+<div class="rule"><span>Charry.</span><span class="es">Leads, MQL y SQL</span><span class="en">Leads, MQLs and SQLs</span><span>03</span></div>
+<div class="two"><h2><span class="es">Del clic</span><span class="en">From click</span><span class="it"><span class="es">al cliente.</span><span class="en">to client.</span></span></h2>
+<p class="lead"><span class="es">En servicios y B2B no optimizo por lead barato. Le devuelvo al algoritmo la etapa que paga: SQL, cita, venta o cuenta fondeada.</span><span class="en">In services and B2B I don't optimise for cheap leads. I feed the algorithm the stage that pays: SQL, booking, sale or funded account.</span></p></div>
+<div class="fun pre" id="fun">
+<div class="fr"><span class="lb"><span class="es">Clic</span><span class="en">Click</span></span><div class="bx" style="width:100%">Meta · Google · LinkedIn · TikTok</div><span class="nt"><span class="es">Ángulos por avatar</span><span class="en">Angles per persona</span></span></div>
+<div class="fr"><span class="lb">Lead</span><div class="bx" style="width:82%"><span class="es">Formulario · WhatsApp · landing</span><span class="en">Form · WhatsApp · landing</span></div><span class="nt"><span class="es">Calificación en el formulario</span><span class="en">Qualifying questions</span></span></div>
+<div class="fr"><span class="lb">MQL</span><div class="bx" style="width:62%"><span class="es">Encaja con el perfil</span><span class="en">Fits the profile</span></div><span class="nt"><span class="es">Nurturing email + WhatsApp</span><span class="en">Email + WhatsApp nurturing</span></span></div>
+<div class="fr hot"><span class="lb">SQL</span><div class="bx" style="width:42%"><span class="es">Listo para ventas</span><span class="en">Sales-ready</span></div><span class="nt"><span class="es">Evento al CRM → CAPI</span><span class="en">CRM event → CAPI</span></span></div>
+<div class="fr win"><span class="lb"><span class="es">Cliente</span><span class="en">Client</span></span><div class="bx" style="width:26%"><span class="es">Venta</span><span class="en">Sale</span></div><span class="nt"><span class="es">La pauta optimiza aquí</span><span class="en">Media optimises here</span></span></div>
+</div>
+<div class="proof3">
+<div><b>750</b><p><span class="es">registros con CPL máximo de USD 2,50.</span><span class="en">sign-ups at a max CPL of USD 2.50.</span></p><span class="mono">Swiset · fintech</span></div>
+<div><b>~9K</b><p><span class="es">leads usados como semilla para lookalikes de cuentas fondeadas.</span><span class="en">leads used as a seed for funded-account lookalikes.</span></p><span class="mono">Cronoss · Salesforce → Meta</span></div>
+<div><b>4,5 <span class="es">años</span><span class="en">yrs</span></b><p><span class="es">de leads para producto financiero: tarjetas, pymes y crédito.</span><span class="en">of leads for financial products: cards, SMEs and loans.</span></p><span class="mono">Banco de Occidente</span></div>
+</div>
+</div>
+</section>
+<section class="sp" id="casos">
+<div class="wrap">
+<div class="rule"><span>Charry.</span><span class="es">Casos</span><span class="en">Cases</span><span>04</span></div>
+<div class="two"><h2><span class="es">Cinco cuentas,</span><span class="en">Five accounts,</span><span class="it"><span class="es">una decisión clave en cada una.</span><span class="en">one key call in each.</span></span></h2>
+<p class="lead"><span class="es">Desliza. Cada tarjeta: el problema, lo que decidí y el número.</span><span class="en">Swipe. Each card: the problem, my call and the number.</span></p></div>
+<div class="car" id="car">
+<article class="card"><div class="top"><span class="mono" style="color:var(--dmute)">01 · E-commerce</span><span class="k">21,9x</span></div>
+<h3>Vitalis Navitas <span class="it">· 3 <span class="es">países</span><span class="en">countries</span></span></h3>
+<p><span class="es"><b>Decisión:</b> plan de Hot Sale en 4 fases y un War Room propio con API de Shopify, Brevo y Claude.</span><span class="en"><b>Call:</b> a 4-phase Hot Sale plan and a custom War Room on the Shopify, Brevo and Claude APIs.</span></p>
+<div class="vz" id="v1"></div></article>
+<article class="card"><div class="top"><span class="mono" style="color:var(--dmute)">02 · Fintech</span><span class="k">750</span></div>
+<h3>Swiset <span class="it">· Trading World Cup</span></h3>
+<p><span class="es"><b>Decisión:</b> leer por país. India tenía el 94% de las visitas y escondía que Colombia y Honduras eran los más eficientes.</span><span class="en"><b>Call:</b> read by country. India held 94% of visits and hid that Colombia and Honduras were most efficient.</span></p>
+<div class="vz"><div class="hb"><span><span class="es">Gasto</span><span class="en">Spend</span> IN</span><span class="t"><i class="r" style="width:40.7%"></i></span><b>40,7%</b></div><div class="hb"><span><span class="es">Visitas</span><span class="en">Visits</span> IN</span><span class="t"><i class="r" style="width:93.9%"></i></span><b>93,9%</b></div><div class="hb"><span><span class="es">Registros</span><span class="en">Sign-ups</span></span><span class="t"><i style="width:100%"></i></span><b>750</b></div></div></article>
+<article class="card"><div class="top"><span class="mono" style="color:var(--dmute)">03 · Lead → SQL</span><span class="k">CAPI</span></div>
+<h3>Cronoss <span class="it">· <span class="es">actual</span><span class="en">current</span></span></h3>
+<p><span class="es"><b>Decisión:</b> optimizar por cuenta fondeada, no por lead. Salesforce devuelve cada etapa a Meta.</span><span class="en"><b>Call:</b> optimise for funded accounts, not leads. Salesforce sends every stage back to Meta.</span></p>
+<div class="vz"><div class="pp"><span>Lead</span><span>Contact</span><span>Qualified</span><span>Registered</span><span class="on">Funded</span></div></div></article>
+<article class="card"><div class="top"><span class="mono" style="color:var(--dmute)">04 · <span class="es">Finanzas reguladas</span><span class="en">Regulated finance</span></span><span class="k">21</span></div>
+<h3>Money Lab <span class="it">· Roberto Ruarte</span></h3>
+<p><span class="es"><b>Decisión:</b> auditar cada pieza contra la política de Meta antes de gastar, y separar testeo, escala y evergreen en 3 cuentas.</span><span class="en"><b>Call:</b> audit every piece against Meta policy before spending, and split testing, scale and evergreen into 3 accounts.</span></p>
+<div class="vz"><div class="st"><i style="width:33%;background:#c4e326">7</i><i style="width:57%;background:#8a8c8f">12</i><i style="width:10%;background:#ff6b57">2</i></div><p class="mono" style="color:var(--dmute)"><span class="es">pasan · ajustar · no pautar</span><span class="en">pass · fix · do not run</span></p></div></article>
+<article class="card"><div class="top"><span class="mono" style="color:var(--dmute)">05 · <span class="es">Operación</span><span class="en">Operations</span></span><span class="k">10+</span></div>
+<h3><span class="es">Cero sorpresas</span><span class="en">No surprises</span> <span class="it">· <span class="es">multicuenta</span><span class="en">multi-account</span></span></h3>
+<p><span class="es"><b>Decisión:</b> un control de vuelo diario con IA que pone semáforo a cada cuenta y vuelve cada alerta una tarea.</span><span class="en"><b>Call:</b> a daily AI flight check that traffic-lights every account and turns each alert into a task.</span></p>
+<div class="vz"><div class="dots9" id="d9"></div><p class="mono" style="color:var(--dmute)"><span class="es">vista de ejemplo</span><span class="en">sample view</span></p></div></article>
+</div>
+<div class="carnav"><button id="prev" aria-label="Anterior">←</button><button id="next" aria-label="Siguiente">→</button></div>
+</div>
+</section>
+<section class="sp steel" id="ruta">
+<div class="wrap">
+<div class="rule"><span>Charry.</span><span class="es">Trayectoria</span><span class="en">Career</span><span>05</span></div>
+<div class="two"><h2><span class="es">Banca, agencia,</span><span class="en">Banking, agency,</span><span class="it"><span class="es">e-commerce y fintech.</span><span class="en">e-commerce and fintech.</span></span></h2>
+<p class="lead"><span class="es">Siete años, en empresa, agencia y consultoría.</span><span class="en">Seven years, in-house, agency and consulting.</span></p></div>
+<div class="gantt" id="gantt"></div>
+<p class="gnote"><span class="es">Barras por año; los proyectos de consultoría corren en paralelo.</span><span class="en">Bars by year; consulting projects run in parallel.</span></p>
+<div class="cl" id="cli"></div>
+</div>
+</section>
+<section class="sp" id="stack">
+<div class="wrap">
+<div class="rule"><span>Charry.</span>Stack<span>06</span></div>
+<div class="two"><h2><span class="es">13 plataformas,</span><span class="en">13 platforms,</span><span class="it"><span class="es">un solo criterio.</span><span class="en">one standard.</span></span></h2>
+<p class="lead"><span class="es">Pauta, medición, automatización e IA en el día a día.</span><span class="en">Media, measurement, automation and AI, every day.</span></p></div>
+<div class="logos" id="logos"></div>
+<div class="txt" id="txt"></div>
+<div class="certs">
+<div><b>Anthropic Academy</b><span><span class="es">18+ cursos · Claude Code, MCP, agentes · 2026</span><span class="en">18+ courses · Claude Code, MCP, agents · 2026</span></span></div>
+<div><b>Google Skillshop</b><span><span class="es">Search, Shopping, Video, Medición, AI Ads · 2026</span><span class="en">Search, Shopping, Video, Measurement, AI Ads · 2026</span></span></div>
+<div><b>Media Buying Professional</b><span>Meta · Google · TikTok · 2023</span></div>
+<div><b>OBS · Icesi</b><span><span class="es">Maestría en curso · Mercadeo Internacional 2019</span><span class="en">Master's in progress · Int'l Marketing 2019</span></span></div>
+</div>
+</div>
+</section>
+<section class="sp steel">
+<div class="wrap about">
+<div class="ph"><img src="p.webp" alt="Johan Charry" width="800" height="800"><span class="tag">Cali · Colombia</span></div>
+<div>
+<div class="rule" style="margin-bottom:32px"><span>Charry.</span><span class="es">Sobre mí</span><span class="en">About</span><span>07</span></div>
+<h2><span class="es">Hola, soy Johan.</span><span class="en">Hi, I'm Johan.</span><span class="it"><span class="es">Pienso en sistemas.</span><span class="en">I think in systems.</span></span></h2>
+<p class="lead" style="margin-top:24px"><span class="es">Vengo de entrenar CrossFit: no gana el mejor día, gana la base que aguanta la temporada. Así monto cada cuenta.</span><span class="en">I come from CrossFit: the best day doesn't win, the base that lasts the season does. That's how I build every account.</span></p>
+<div class="facts">
+<div><b>Universidad Icesi</b><span><span class="es">Mercadeo Internacional</span><span class="en">International Marketing</span></span></div>
+<div><b>OBS Business School</b><span><span class="es">Maestría en curso</span><span class="en">Master's in progress</span></span></div>
+<div><b><span class="es">Español · inglés · francés</span><span class="en">Spanish · English · French</span></b><span><span class="es">nativo · B2 · A2</span><span class="en">native · B2 · A2</span></span></div>
+<div><b><span class="es">También construyo</span><span class="en">I also build</span></b><span><span class="es">landings, apps, cursos en Hotmart</span><span class="en">landings, apps, Hotmart courses</span></span></div>
+</div>
+</div>
+</div>
+</section>
+<section class="sp cta" id="contacto">
+<div class="wrap">
+<div class="rule"><span>Charry.</span><span class="es">Contacto</span><span class="en">Contact</span><span>08</span></div>
+<h2><span class="es">¿Escalamos</span><span class="en">Shall we scale</span><span class="it"><span class="es">tu próxima cuenta?</span><span class="en">your next account?</span></span></h2>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:36px"><a class="btn m" href="https://wa.me/573155237363">WhatsApp</a><a class="btn g" href="https://www.linkedin.com/in/johan-sebastian-charry">LinkedIn</a></div>
+<div class="cl2">
+<div><span class="mono" style="color:var(--dmute)">WhatsApp</span><span class="v">+57 315 523 7363</span><button class="cp" data-c="+573155237363"><span class="es">Copiar</span><span class="en">Copy</span></button></div>
+<div><span class="mono" style="color:var(--dmute)">Email</span><span class="v">sebaschamontoya@gmail.com</span><button class="cp" data-c="sebaschamontoya@gmail.com"><span class="es">Copiar</span><span class="en">Copy</span></button></div>
+<div><span class="mono" style="color:var(--dmute)">LinkedIn</span><span class="v">in/johan-sebastian-charry</span><button class="cp" data-c="linkedin.com/in/johan-sebastian-charry"><span class="es">Copiar</span><span class="en">Copy</span></button></div>
+<div><span class="mono" style="color:var(--dmute)">Instagram</span><span class="v">@yosoysebastianc</span><button class="cp" data-c="@yosoysebastianc"><span class="es">Copiar</span><span class="en">Copy</span></button></div>
+</div>
+</div>
+</section>
+<footer><span>© 2026 Johan Sebastián Charry Montoya</span><span>Paid Media &amp; Growth · Cali, Colombia</span></footer>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const T=(a,b)=>`<span class="es">${a}</span><span class="en">${b??a}</span>`;
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* language */
+const setL=l=>{document.documentElement.lang=l;$('#les').setAttribute('aria-pressed',l==='es');$('#len').setAttribute('aria-pressed',l==='en');try{localStorage.setItem('jc-l',l)}catch(e){}};
+$('#les').onclick=()=>setL('es');$('#len').onclick=()=>setL('en');
+try{const s=localStorage.getItem('jc-l');if(s==='en')setL('en')}catch(e){}
+/* marquee */
+const br=['Banco de Occidente','Vitalis Navitas','Studio F','Maple Bear','Blue Diamond Resort','Office Max','Swiset','Cronoss','Premium Rebate','Alta Vista Digital','LE TERQE','Klak Hats','Money Lab','Dava’j','Noemon Global'];
+$('#mq').innerHTML=(br.map(b=>`<span>${b}</span>`).join('')).repeat(2);
+/* case 1 bars */
+$('#v1').innerHTML=[['Meta',45],['MercadoLibre',25],['TikTok',14],['Google',12],['Pinterest',4]].map(([n,v],i)=>`<div class="hb"><span>${n}</span><span class="t"><i class="${i?'g':''}" style="width:${v/45*100}%"></i></span><b>${v}%</b></div>`).join('')+`<p class="mono" style="color:var(--dmute)">${T('reparto Hot Sale · ARS 182M','Hot Sale split · ARS 182M')}</p>`;
+$('#d9').innerHTML=[['Cronoss'],['LE TERQE','#8a8c8f'],['Klak'],['Ruarte'],['Fede','#ff6b57'],['Swiset'],['Noemon','#8a8c8f'],['Dava’j']].map(([n,c])=>`<span style="${c?'--c:'+c:''}">${n}</span>`).join('');
+/* carousel */
+const car=$('#car');const step=d=>car.scrollBy({left:d*(car.querySelector('.card').offsetWidth+16),behavior:RM?'auto':'smooth'});
+$('#prev').onclick=()=>step(-1);$('#next').onclick=()=>step(1);
+car.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});car.tabIndex=0;
+/* gantt 2019-2027 */
+const Y0=2019,Y1=2027,P=y=>(y-Y0)/(Y1-Y0)*100;
+const jobs=[['Banco de Occidente',T('Especialista senior','Senior specialist'),[[2019.5,2024.08]]],['ABCW Global / Ibrand',T('Director digital','Digital director'),[[2023,2023.95]]],['Swiset',T('Paid media manager · proyectos','Paid media manager · projects'),[[2023.2,2024.9],[2026.3,2026.92]]],['Premium Rebate','Paid media',[[2024,2024.95]]],['Studio F','Paid media specialist',[[2024.3,2025.6]]],['Vitalis Navitas','Growth & paid media LATAM',[[2025,2026.55]]],['Alta Vista Digital',T('España · 7 cuentas','Spain · 7 accounts'),[[2026,2026.75]]],['Cronoss','Paid media & traffic manager',[[2026.58,2026.92]],1],[T('Consultor independiente','Independent consultant'),T('15+ clientes','15+ clients'),[[2026.1,2026.92]],1]];
+$('#gantt').innerHTML=`<div class="yrs"><span></span>${[2019,2020,2021,2022,2023,2024,2025,2026].map(y=>`<span>${y}</span>`).join('')}</div>`+jobs.map(([n,r,segs,now])=>`<div class="gr"><div class="nm">${n}<small>${r}</small></div><div class="lane">${segs.map((s,i)=>`<i class="${now&&i===segs.length-1?'now':''}" style="left:${P(s[0])}%;width:${P(s[1])-P(s[0])}%"></i>`).join('')}</div></div>`).join('');
+$('#cli').innerHTML=['LE TERQE','Klak Hats','Money Lab · Ruarte','Money Lab · Fede Essess','Swiset','Noemon Global','Jenny Agudelo · London','Me Time Off · London','Dava’j','Belati Shop','Cima del Viento','MG Skincare','Mágica Escultura','Zylora','Trendify'].map(c=>`<span>${c}</span>`).join('');
+/* logos */
+const IC=[['meta','Meta'],['googleads','Google Ads'],['tiktok','TikTok'],['youtube','YouTube'],['instagram','Instagram'],['x','X Ads'],['pinterest','Pinterest'],['snapchat','Snapchat'],['apple','Apple Ads'],['shopify','Shopify'],['googleanalytics','GA4'],['googletagmanager','GTM'],['looker','Looker Studio'],['hubspot','HubSpot'],['brevo','Brevo'],['whatsapp','WhatsApp API'],['n8n','n8n'],['make','Make'],['zapier','Zapier'],['claude','Claude'],['cloudflare','Cloudflare'],['vercel','Vercel'],['netlify','Netlify'],['googlesheets','Sheets'],['clickup','ClickUp'],['asana','Asana'],['trello','Trello'],['notion','Notion'],['figma','Figma'],['hotjar','Hotjar']];
+$('#logos').innerHTML=IC.map(([k,n])=>`<div class="lg"><img src="https://cdn.jsdelivr.net/npm/simple-icons@16.38.1/icons/${k}.svg" alt="" width="30" height="30" loading="lazy"><span>${n}</span></div>`).join('');
+$('#txt').innerHTML=['LinkedIn Ads','Salesforce','Klaviyo','DV360','Bing Ads','Taboola','MercadoLibre Ads','Petal Ads','Windsor.ai','Manus','Sora','Fal.ai','Twilio','Power BI','Optmyzr','MCP'].map(x=>`<span>${x}</span>`).join('');
+/* map */
+const ms=$('#map');
+const MK={'170':1,'152':1,'032':1,'591':1,'840':1,'484':1,'724':1,'643':1,'356':1,'144':1,'826':1,'340':1,'320':1,'604':1,'218':1,'188':1,'222':1,'558':1,'214':1,'600':1,'858':1};
+const drawMap=async()=>{try{
+const w=await (await fetch('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json')).json();
+const feats=topojson.feature(w,w.objects.countries).features.filter(f=>f.id!=='010');
+const W=1000,H=500,proj=d3.geoNaturalEarth1().fitExtent([[10,10],[W-10,H-10]],{type:'Sphere'});
+const cv2=document.createElement('canvas');cv2.width=W;cv2.height=H;const c2=cv2.getContext('2d',{willReadFrequently:true});const gp=d3.geoPath(proj,c2);
+for(const f of feats){c2.beginPath();gp(f);c2.fillStyle=MK[f.id]?'#00ff00':'#ff0000';c2.fill()}
+const px=c2.getImageData(0,0,W,H).data;
+let h='<defs><radialGradient id="pg"><stop offset="0" stop-color="#c4e326" stop-opacity=".9"/><stop offset="1" stop-color="#c4e326" stop-opacity="0"/></radialGradient></defs>';
+for(let y=6;y<H;y+=8.5)for(let x=6;x<W;x+=8.5){const i=(Math.round(y)*W+Math.round(x))*4;if(px[i+1]>200)h+=`<circle cx="${x}" cy="${y}" r="2.9" fill="#c4e326"/>`;else if(px[i]>200)h+=`<circle cx="${x}" cy="${y}" r="2.2" fill="#3d3d3d"/>`}
+const [cx,cy]=proj([-76.53,3.45]);
+const pins=Object.keys(MK).map(id=>{const f=feats.find(f=>f.id===id);if(!f)return null;let c=proj(d3.geoCentroid(f));if(id==='840')c=proj([-98,39]);if(id==='643')c=proj([45,57]);return c}).filter(Boolean);
+pins.forEach(([x,y],i)=>{if(Math.abs(x-cx)+Math.abs(y-cy)<6)return;const mx=(cx+x)/2,my=Math.min(cy,y)-Math.abs(x-cx)*.28-20;h+=`<path class="arc" d="M${cx},${cy} Q${mx},${my} ${x},${y}" fill="none" stroke="#c4e326" stroke-opacity=".55" stroke-width="1.2" style="--i:${i}"/>`});
+pins.forEach(([x,y],i)=>{h+=`<circle cx="${x}" cy="${y}" r="9" fill="url(#pg)" class="pl" style="--i:${i}"/><circle cx="${x}" cy="${y}" r="3.2" fill="#f7fbe6"/>`});
+h+=`<circle cx="${cx}" cy="${cy}" r="16" fill="url(#pg)"/><circle cx="${cx}" cy="${cy}" r="5" fill="#fff"/><text x="${cx+12}" y="${cy+22}" fill="#f1f2f3" font-size="14" font-family="Geist Mono" style="paint-order:stroke;stroke:#1c1d1d;stroke-width:4px">CALI</text>`;
+ms.innerHTML=h;}catch(e){ms.innerHTML='<text x="500" y="250" text-anchor="middle" fill="#8a8c8f" font-size="18">21 · LATAM · USA · EU · ASIA</text>'}};
+drawMap();
+const st=document.createElement('style');st.textContent=`.arc{stroke-dasharray:600;stroke-dashoffset:600;animation:dr 2.4s cubic-bezier(.4,0,.2,1) forwards;animation-delay:calc(var(--i)*90ms)}@keyframes dr{to{stroke-dashoffset:0}}.pl{transform-box:fill-box;transform-origin:center;animation:pp 2.6s ease-out infinite;animation-delay:calc(var(--i)*130ms)}@keyframes pp{0%{transform:scale(.4);opacity:1}100%{transform:scale(2.6);opacity:0}}@media(prefers-reduced-motion:reduce){.arc{animation:none;stroke-dashoffset:0}.pl{animation:none}}`;document.head.appendChild(st);
+/* reveal-on-view: funnel + count up (content is final at load) */
+const io=new IntersectionObserver(es=>{for(const e of es){if(!e.isIntersecting)continue;const t=e.target;io.unobserve(t);
+if(t.id==='fun'){t.classList.remove('pre');continue}
+if(RM)continue;const to=parseFloat(t.dataset.to),x=t.dataset.x||'',dec=(String(t.dataset.to).split('.')[1]||'').length,t0=performance.now(),dur=1400,lang=()=>document.documentElement.lang;
+const f=n=>{let s=n.toFixed(dec);if(lang()==='es')s=s.replace('.',',');return s+x};
+const tick=now=>{const k=Math.min(1,(now-t0)/dur),e2=1-Math.pow(1-k,3);t.textContent=f(to*e2);if(k<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)}},{threshold:.35});
+io.observe($('#fun'));document.querySelectorAll('[data-to]').forEach(n=>io.observe(n));
+if(RM)$('#fun').classList.remove('pre');
+/* copy */
+document.querySelectorAll('.cp').forEach(b=>b.onclick=async()=>{const o=b.innerHTML;try{await navigator.clipboard.writeText(b.dataset.c);b.textContent='✓'}catch(e){b.textContent=b.dataset.c}setTimeout(()=>b.innerHTML=o,1500)});
+/* loader */
+const ld=$('#ld');
+if(RM)ld.remove();else{setTimeout(()=>{if(ld.isConnected){ld.classList.add('out');setTimeout(()=>ld.remove(),1100)}},2200);let n=0;const go=()=>{n=Math.min(100,n+Math.max(1,Math.round((100-n)/7)));$('#ldn').textContent=n;$('#ldb').style.width=n+'%';if(n<100)setTimeout(go,26);else setTimeout(()=>{ld.classList.add('out');setTimeout(()=>ld.remove(),1100)},220)};go()}
+/* chrome rings */
+const cv=$('#gl');
+try{if(!window.THREE)throw 0;
+const R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});R.setPixelRatio(Math.min(2,devicePixelRatio));R.outputEncoding=THREE.sRGBEncoding;R.toneMapping=THREE.ACESFilmicToneMapping;
+const sc=new THREE.Scene();const cam=new THREE.PerspectiveCamera(32,1,.1,100);cam.position.set(0,0,14);
+const c=document.createElement('canvas');c.width=1024;c.height=512;const x=c.getContext('2d');
+x.fillStyle='#141515';x.fillRect(0,0,1024,512);
+const sx=(y,h,a,col)=>{const g=x.createLinearGradient(0,y,0,y+h);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(.5,col.replace('A',a));g.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=g;x.fillRect(0,y,1024,h)};
+sx(70,90,1,'rgba(255,255,255,A)');sx(210,40,.7,'rgba(255,255,255,A)');sx(300,120,.5,'rgba(196,227,38,A)');sx(430,50,.6,'rgba(255,255,255,A)');
+for(let i=0;i<6;i++){x.fillStyle='rgba(255,255,255,.9)';x.fillRect(80+i*160,0,10+i%3*8,512)}
+const tex=new THREE.CanvasTexture(c);tex.mapping=THREE.EquirectangularReflectionMapping;tex.encoding=THREE.sRGBEncoding;
+const pm=new THREE.PMREMGenerator(R);const env=pm.fromEquirectangular(tex).texture;sc.environment=env;
+const mat=new THREE.MeshStandardMaterial({color:0xffffff,metalness:1,roughness:.08,envMap:env,envMapIntensity:1.3});
+const grp=new THREE.Group();sc.add(grp);const N=9,rings=[];
+for(let i=0;i<N;i++){const t=i/(N-1);const g=new THREE.TorusGeometry(.75+t*.55,.16+t*.07,48,140);const m=new THREE.Mesh(g,mat);
+m.position.set(-1.2+t*7.2,.4+Math.pow(t,1.5)*3.1,-2+t*1.2);m.userData={t,base:i*.55};m.scale.set(1,1.55,1);grp.add(m);rings.push(m)}
+sc.add(new THREE.AmbientLight(0xffffff,.15));
+let mx=0,my=0;addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+const size=()=>{const w=cv.clientWidth,h2=cv.clientHeight;R.setSize(w,h2,false);cam.aspect=w/h2;cam.position.z=w<700?22:15;grp.position.y=w<700?2.4:.9;grp.position.x=w<700?-2.6:0;cam.updateProjectionMatrix()};
+const rs=new ResizeObserver(size);rs.observe(cv);size();
+const clk=new THREE.Clock();
+const loop=()=>{const tt=clk.getElapsedTime();rings.forEach(r=>{r.rotation.y=r.userData.base+tt*.35+r.userData.t*1.6;r.rotation.x=.35+Math.sin(tt*.4+r.userData.t*3)*.18});grp.rotation.y+=(mx*.25-grp.rotation.y)*.04;grp.rotation.x+=(my*.12-grp.rotation.x)*.04;R.render(sc,cam);if(!RM)requestAnimationFrame(loop)};loop();
+}catch(e){cv.style.background='radial-gradient(60% 60% at 70% 40%,rgba(196,227,38,.18),transparent 70%)'}
+}
+</script>
+</body>
+</html>
