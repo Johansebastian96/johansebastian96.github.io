@@ -68,6 +68,16 @@ nav{position:fixed;z-index:60;top:14px;left:50%;transform:translateX(-50%);width
 .live{display:inline-flex;align-items:center;gap:10px;color:#cdcfd2;font-size:14px;margin-bottom:22px}
 .live i{width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 0 rgba(196,227,38,.6);animation:pulse 2s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 12px rgba(196,227,38,0)}100%{box-shadow:0 0 0 0 rgba(196,227,38,0)}}
+/* brand wall */
+.bw{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--dl);border-left:1px solid var(--dl)}
+.bw>div{border-right:1px solid var(--dl);border-bottom:1px solid var(--dl);padding:28px 22px 22px;min-height:170px;display:flex;flex-direction:column;justify-content:space-between;transition:background .3s}
+.bw>div:hover{background:#232424}
+.bw b{font-size:clamp(24px,2.3vw,34px);font-weight:300;letter-spacing:-.04em;line-height:1;color:#ebecee}
+.bw b i{font-family:'Newsreader',serif;font-weight:400}
+.bw .mono{color:var(--dmute)}
+.bw .mx{background:linear-gradient(160deg,rgba(196,227,38,.10),transparent 60%)}
+.bw .mx .tag{display:inline-block;font-family:'Geist Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#1c1d1d;background:#c4e326;border-radius:99px;padding:4px 9px;margin-bottom:14px;width:max-content}
+@media(max-width:820px){.bw{grid-template-columns:repeat(2,minmax(0,1fr))}.bw>div{min-height:130px}}
 /* marquee */
 .mq{overflow:hidden;border-block:1px solid var(--dl);padding:26px 0;background:var(--bk)}
 .mq .tr{display:flex;gap:64px;width:max-content;animation:mq 55s linear infinite}
@@ -219,6 +229,14 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;paddin
 </div>
 </header>
 <div class="mq" aria-label="Marcas"><div class="tr" id="mq"></div></div>
+<section class="sp" id="marcas">
+<div class="wrap">
+<div class="rule"><span>Charry.</span><span class="es">Marcas</span><span class="en">Brands</span><span>★</span></div>
+<div class="two"><h2><span class="es">Marcas que he pautado,</span><span class="en">Brands I have run ads for,</span><span class="it"><span class="es">de México a Dubái.</span><span class="en">from Mexico to Dubai.</span></span></h2>
+<p class="lead"><span class="es">En México dirigí la pauta de 7 marcas norteamericanas desde la agencia ABCW / Ibrand.</span><span class="en">In Mexico I led paid media for 7 North American brands at ABCW / Ibrand agency.</span></p></div>
+<div class="bw"><div class="mx"><div><span class="tag">México</span><br><b>Office<i>Max</i></b></div><span class="mono">Retail · México<br>ABCW / Ibrand</span></div><div class="mx"><div><span class="tag">México</span><br><b>Blue Diamond <i>Resorts</i></b></div><span class="mono">Hospitalidad · México y Caribe<br>ABCW / Ibrand</span></div><div class="mx"><div><span class="tag">México</span><br><b>Maple <i>Bear</i></b></div><span class="mono">Educación · México<br>ABCW / Ibrand</span></div><div class=""><div><b>Banco de <i>Occidente</i></b></div><span class="mono">Banca · Colombia<br>2019–2024</span></div><div class=""><div><b>Studio <i>F</i></b></div><span class="mono">Moda · 5 países<br>Retail LATAM</span></div><div class=""><div><b>Vitalis <i>Navitas</i></b></div><span class="mono">Suplementos · CO · CL · AR<br>E-commerce</span></div><div class=""><div><b>Swiset</b></div><span class="mono">Fintech · Europa, Asia, LATAM<br>B2B / B2C</span></div><div class=""><div><b>Cronoss</b></div><span class="mono">Educación financiera · Dubái<br>Leads → SQL</span></div></div>
+</div>
+</section>
 <section class="sp steel" id="numeros">
 <div class="wrap">
 <div class="rule"><span>Charry.</span><span class="es">Resultados</span><span class="en">Results</span><span>01</span></div>
@@ -369,7 +387,7 @@ const setL=l=>{document.documentElement.lang=l;$('#les').setAttribute('aria-pres
 $('#les').onclick=()=>setL('es');$('#len').onclick=()=>setL('en');
 try{const s=localStorage.getItem('jc-l');if(s==='en')setL('en')}catch(e){}
 /* marquee */
-const br=['Banco de Occidente','Vitalis Navitas','Studio F','Maple Bear','Blue Diamond Resort','Office Max','Swiset','Cronoss','Premium Rebate','Alta Vista Digital','LE TERQE','Klak Hats','Money Lab','Dava’j','Noemon Global'];
+const br=['Banco de Occidente','Vitalis Navitas','Studio F','OfficeMax','Blue Diamond Resorts','Maple Bear','Swiset','Cronoss','Premium Rebate','Alta Vista Digital','LE TERQE','Klak Hats','Money Lab','Dava’j','Noemon Global'];
 $('#mq').innerHTML=(br.map(b=>`<span>${b}</span>`).join('')).repeat(2);
 /* case 1 bars */
 $('#v1').innerHTML=[['Meta',45],['MercadoLibre',25],['TikTok',14],['Google',12],['Pinterest',4]].map(([n,v],i)=>`<div class="hb"><span>${n}</span><span class="t"><i class="${i?'g':''}" style="width:${v/45*100}%"></i></span><b>${v}%</b></div>`).join('')+`<p class="mono" style="color:var(--dmute)">${T('reparto Hot Sale · ARS 182M','Hot Sale split · ARS 182M')}</p>`;
@@ -380,7 +398,7 @@ $('#prev').onclick=()=>step(-1);$('#next').onclick=()=>step(1);
 car.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});car.tabIndex=0;
 /* gantt 2019-2027 */
 const Y0=2019,Y1=2027,P=y=>(y-Y0)/(Y1-Y0)*100;
-const jobs=[['Banco de Occidente',T('Especialista senior','Senior specialist'),[[2019.5,2024.08]]],['ABCW Global / Ibrand',T('Director digital','Digital director'),[[2023,2023.95]]],['Swiset',T('Paid media manager · proyectos','Paid media manager · projects'),[[2023.2,2024.9],[2026.3,2026.92]]],['Premium Rebate','Paid media',[[2024,2024.95]]],['Studio F','Paid media specialist',[[2024.3,2025.6]]],['Vitalis Navitas','Growth & paid media LATAM',[[2025,2026.55]]],['Alta Vista Digital',T('España · 7 cuentas','Spain · 7 accounts'),[[2026,2026.75]]],['Cronoss','Paid media & traffic manager',[[2026.58,2026.92]],1],[T('Consultor independiente','Independent consultant'),T('15+ clientes','15+ clients'),[[2026.1,2026.92]],1]];
+const jobs=[['Banco de Occidente',T('Especialista senior','Senior specialist'),[[2019.5,2024.08]]],['ABCW Global / Ibrand',T('Director digital · México · OfficeMax, Blue Diamond, Maple Bear','Digital director · Mexico · OfficeMax, Blue Diamond, Maple Bear'),[[2023,2023.95]]],['Swiset',T('Paid media manager · proyectos','Paid media manager · projects'),[[2023.2,2024.9],[2026.3,2026.92]]],['Premium Rebate','Paid media',[[2024,2024.95]]],['Studio F','Paid media specialist',[[2024.3,2025.6]]],['Vitalis Navitas','Growth & paid media LATAM',[[2025,2026.55]]],['Alta Vista Digital',T('España · 7 cuentas','Spain · 7 accounts'),[[2026,2026.75]]],['Cronoss','Paid media & traffic manager',[[2026.58,2026.92]],1],[T('Consultor independiente','Independent consultant'),T('15+ clientes','15+ clients'),[[2026.1,2026.92]],1]];
 $('#gantt').innerHTML=`<div class="yrs"><span></span>${[2019,2020,2021,2022,2023,2024,2025,2026].map(y=>`<span>${y}</span>`).join('')}</div>`+jobs.map(([n,r,segs,now])=>`<div class="gr"><div class="nm">${n}<small>${r}</small></div><div class="lane">${segs.map((s,i)=>`<i class="${now&&i===segs.length-1?'now':''}" style="left:${P(s[0])}%;width:${P(s[1])-P(s[0])}%"></i>`).join('')}</div></div>`).join('');
 $('#cli').innerHTML=['LE TERQE','Klak Hats','Money Lab · Ruarte','Money Lab · Fede Essess','Swiset','Noemon Global','Jenny Agudelo · London','Me Time Off · London','Dava’j','Belati Shop','Cima del Viento','MG Skincare','Mágica Escultura','Zylora','Trendify'].map(c=>`<span>${c}</span>`).join('');
 /* logos */
